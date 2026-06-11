@@ -1,0 +1,17 @@
+{
+    "name": "samuel/test-unitaire-phpunit-main",
+    "autoload": {
+        "psr-4": {
+            "Samuel\\TestUnitairePhpunitMain\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "samuel-corinthe",
+            "email": "samuel.corinthe@hotmail.fr"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "10"
+    }
+}
